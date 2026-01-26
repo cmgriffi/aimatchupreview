@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Matchup Review - Honest AI Tool Comparisons</title>
+    <meta name="description" content="No-fluff comparisons of AI tools. Claude vs ChatGPT, Cursor vs Copilot, and more. Honest verdicts for real users.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            line-height: 1.6; 
+            color: #1a1a1a; 
+            background: #fafafa;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        
+        header { 
+            background: #000; 
+            color: #fff; 
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 700; font-size: 1.25rem; }
+        .logo span { color: #22c55e; }
+        
+        .hero { 
+            padding: 80px 0 60px; 
+            text-align: center;
+            background: linear-gradient(180deg, #000 0%, #1a1a1a 100%);
+            color: #fff;
+        }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 16px; font-weight: 700; }
+        .hero p { font-size: 1.25rem; color: #888; max-width: 600px; margin: 0 auto; }
+        
+        .comparisons { padding: 60px 0; }
+        .comparisons h2 { font-size: 1.5rem; margin-bottom: 30px; text-align: center; }
+        
+        .card { 
+            background: #fff; 
+            border-radius: 12px; 
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            transition: box-shadow 0.2s;
+        }
+        .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        .card a { text-decoration: none; color: inherit; }
+        .card h3 { font-size: 1.25rem; margin-bottom: 8px; color: #000; }
+        .card p { color: #666; margin-bottom: 12px; }
+        .card .verdict { 
+            font-size: 0.875rem; 
+            color: #22c55e; 
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .card .verdict::before { content: "→"; }
+        
+        footer { 
+            border-top: 1px solid #eee; 
+            padding: 40px 0; 
+            text-align: center; 
+            color: #888;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">AI<span>Matchup</span></div>
+            <nav>Comparisons</nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <h1>Honest AI Tool Comparisons</h1>
+            <p>No fluff. No "it depends." Just clear verdicts to help you pick the right AI tool.</p>
+        </div>
+    </section>
+    
+    <section class="comparisons">
+        <div class="container">
+            <h2>Latest Comparisons</h2>
+            
+            <article class="card">
+                <a href="/claude-vs-chatgpt">
+                    <h3>Claude vs ChatGPT (2026)</h3>
+                    <p>The two titans of AI assistants. Which one deserves your $20/month?</p>
+                    <div class="verdict">Claude wins for writing. ChatGPT wins for ecosystem.</div>
+                </a>
+            </article>
+            
+            <article class="card">
+                <a href="/cursor-vs-github-copilot">
+                    <h3>Cursor vs GitHub Copilot (Coming Soon)</h3>
+                    <p>AI-powered coding: the new IDE vs the plugin approach.</p>
+                    <div class="verdict">Full comparison dropping this week</div>
+                </a>
+            </article>
+            
+            <article class="card">
+                <a href="/midjourney-vs-dalle">
+                    <h3>Midjourney vs DALL-E 3 (Coming Soon)</h3>
+                    <p>The image generation showdown every creative is asking about.</p>
+                    <div class="verdict">Full comparison dropping this week</div>
+                </a>
+            </article>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>© 2026 AI Matchup Review. Built for people who don't have time for BS.</p>
+        </div>
+    </footer>
+</body>
+</html>
