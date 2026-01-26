@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Matchup Review - Honest AI Tool Comparisons</title>
     <meta name="description" content="No-fluff comparisons of AI tools. Claude vs ChatGPT, Cursor vs Copilot, and more. Honest verdicts for real users.">
+    <meta name="keywords" content="AI comparison, AI tools, Claude vs ChatGPT, Cursor vs Copilot, best AI tools 2026">
+    <link rel="canonical" href="https://aimatchupreview.com/">
+    <meta property="og:title" content="AI Matchup Review - Honest AI Tool Comparisons">
+    <meta property="og:description" content="No-fluff comparisons of AI tools. Clear verdicts for real users.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aimatchupreview.com/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,7 +33,7 @@
             z-index: 100;
         }
         header .container { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-weight: 700; font-size: 1.25rem; }
+        .logo { font-weight: 700; font-size: 1.25rem; text-decoration: none; color: #fff; }
         .logo span { color: #22c55e; }
         
         .hero { 
@@ -48,10 +54,13 @@
             padding: 24px;
             margin-bottom: 20px;
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            transition: box-shadow 0.2s;
+            transition: box-shadow 0.2s, transform 0.2s;
         }
-        .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
-        .card a { text-decoration: none; color: inherit; }
+        .card:hover { 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+            transform: translateY(-2px);
+        }
+        .card a { text-decoration: none; color: inherit; display: block; }
         .card h3 { font-size: 1.25rem; margin-bottom: 8px; color: #000; }
         .card p { color: #666; margin-bottom: 12px; }
         .card .verdict { 
@@ -63,6 +72,46 @@
             gap: 6px;
         }
         .card .verdict::before { content: "→"; }
+        .card .tag {
+            display: inline-block;
+            background: #f0f0f0;
+            color: #666;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            margin-right: 8px;
+            margin-bottom: 10px;
+        }
+        .card .tag.hot { background: #fee2e2; color: #dc2626; }
+        
+        .newsletter {
+            background: #000;
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .newsletter h2 { margin-bottom: 12px; }
+        .newsletter p { color: #888; margin-bottom: 24px; }
+        .newsletter form { display: flex; gap: 12px; max-width: 400px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+        .newsletter input[type="email"] {
+            flex: 1;
+            min-width: 200px;
+            padding: 14px 18px;
+            border-radius: 8px;
+            border: none;
+            font-size: 1rem;
+        }
+        .newsletter button {
+            background: #22c55e;
+            color: #fff;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .newsletter button:hover { background: #16a34a; }
         
         footer { 
             border-top: 1px solid #eee; 
@@ -71,12 +120,13 @@
             color: #888;
             font-size: 0.875rem;
         }
+        footer a { color: #888; }
     </style>
 </head>
 <body>
     <header>
         <div class="container">
-            <div class="logo">AI<span>Matchup</span></div>
+            <a href="/" class="logo">AI<span>Matchup</span></a>
             <nav>Comparisons</nav>
         </div>
     </header>
@@ -94,6 +144,7 @@
             
             <article class="card">
                 <a href="/claude-vs-chatgpt">
+                    <span class="tag hot">🔥 Popular</span>
                     <h3>Claude vs ChatGPT (2026)</h3>
                     <p>The two titans of AI assistants. Which one deserves your $20/month?</p>
                     <div class="verdict">Claude wins for writing. ChatGPT wins for ecosystem.</div>
@@ -102,25 +153,48 @@
             
             <article class="card">
                 <a href="/cursor-vs-github-copilot">
-                    <h3>Cursor vs GitHub Copilot (Coming Soon)</h3>
-                    <p>AI-powered coding: the new IDE vs the plugin approach.</p>
-                    <div class="verdict">Full comparison dropping this week</div>
+                    <span class="tag">Coding</span>
+                    <h3>Cursor vs GitHub Copilot (2026)</h3>
+                    <p>The new AI-native IDE vs the proven plugin. Which makes you more productive?</p>
+                    <div class="verdict">Cursor for power. Copilot for compatibility.</div>
                 </a>
             </article>
             
             <article class="card">
                 <a href="/midjourney-vs-dalle">
-                    <h3>Midjourney vs DALL-E 3 (Coming Soon)</h3>
+                    <span class="tag">Coming Soon</span>
+                    <h3>Midjourney vs DALL-E 3</h3>
                     <p>The image generation showdown every creative is asking about.</p>
+                    <div class="verdict">Full comparison dropping this week</div>
+                </a>
+            </article>
+            
+            <article class="card">
+                <a href="/jasper-vs-copy-ai">
+                    <span class="tag">Coming Soon</span>
+                    <h3>Jasper vs Copy.ai</h3>
+                    <p>AI writing tools for marketers. Which one actually saves time?</p>
                     <div class="verdict">Full comparison dropping this week</div>
                 </a>
             </article>
         </div>
     </section>
     
+    <section class="newsletter">
+        <div class="container">
+            <h2>Get New Comparisons First</h2>
+            <p>We drop 2-3 new comparisons per week. No spam, just verdicts.</p>
+            <form action="#" method="POST">
+                <input type="email" placeholder="you@email.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    
     <footer>
         <div class="container">
             <p>© 2026 AI Matchup Review. Built for people who don't have time for BS.</p>
+            <p style="margin-top:10px;"><a href="/privacy">Privacy</a> · <a href="/about">About</a></p>
         </div>
     </footer>
 </body>
