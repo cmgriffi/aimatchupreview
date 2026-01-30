@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Research Analysis Workflow - PM Claude Platform</title>
+  <meta name="description" content="Process and analyze user research data at scale using Claude Code. Extract themes, sentiment, and actionable insights.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-content">
+      <a href="../index.html" class="logo">PM<span>Claude</span></a>
+      <ul class="nav-links">
+        <li><a href="./">Workflows</a></li>
+        <li><a href="../templates/">Templates</a></li>
+        <li><a href="../guides/">Guides</a></li>
+        <li><a href="../guides/getting-started.html">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>User Research Analysis</h1>
+      <p>Process qualitative research data at scale and extract actionable insights.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span>/</span>
+      <a href="./">Workflows</a>
+      <span>/</span>
+      User Research Analysis
+    </div>
+  </div>
+
+  <section class="content-section">
+    <div class="container">
+      <h2>Overview</h2>
+      <p>Analyzing qualitative user research is one of the most time-consuming PM activities. Claude Code can help you process interview transcripts, survey responses, and feedback data to identify patterns and extract insights much faster.</p>
+
+      <div class="tip-box">
+        <h4>Best For</h4>
+        <p>Interview transcript analysis, open-ended survey responses, app store reviews, support ticket themes, and customer feedback synthesis.</p>
+      </div>
+
+      <h2>The Workflow</h2>
+
+      <h3>Step 1: Prepare Your Data</h3>
+      <p>Organize your research data in a format Claude can process. For interview transcripts, ensure they're in plain text or markdown format.</p>
+
+      <div class="code-block">
+I have transcripts from 12 user interviews about our onboarding experience.
+I'll share them in batches. For each batch, I want you to:
+
+1. Identify key quotes (verbatim)
+2. Tag themes that emerge
+3. Note sentiment (positive, negative, neutral)
+4. Flag any surprising insights
+
+Here's the first transcript:
+
+[Paste transcript]
+      </div>
+
+      <h3>Step 2: Process in Batches</h3>
+      <p>For large datasets, process interviews in batches of 3-4, then synthesize across batches.</p>
+
+      <div class="code-block">
+Here are transcripts 4-6. Apply the same analysis framework:
+- Key quotes
+- Themes
+- Sentiment
+- Surprising insights
+
+Also note any themes that are consistent with the first batch.
+
+[Paste transcripts]
+      </div>
+
+      <h3>Step 3: Theme Synthesis</h3>
+      <p>After processing all data, ask Claude to synthesize themes across the entire dataset.</p>
+
+      <div class="code-block">
+Based on all 12 interviews we've analyzed, create a synthesis that includes:
+
+1. Top 5 themes ranked by frequency
+2. Key quotes supporting each theme (2-3 per theme)
+3. User segments that emerged (if any)
+4. Contradictions or tensions between user needs
+5. Immediate opportunities (things we could act on quickly)
+6. Longer-term strategic insights
+
+Format this as a research summary I can share with stakeholders.
+      </div>
+
+      <h3>Step 4: Generate Actionable Recommendations</h3>
+      <p>Transform insights into concrete recommendations for your product roadmap.</p>
+
+      <div class="code-block">
+Based on this research synthesis, generate product recommendations:
+
+For each of the top 5 themes, provide:
+1. Specific feature or improvement suggestion
+2. Expected impact (based on research evidence)
+3. Implementation complexity estimate (low/medium/high)
+4. Which user segment benefits most
+
+Prioritize recommendations that address multiple themes.
+      </div>
+
+      <h3>Step 5: Create Stakeholder Artifacts</h3>
+      <p>Generate presentation-ready summaries for different audiences.</p>
+
+      <div class="code-block">
+Create three versions of this research summary:
+
+1. Executive summary (1 paragraph, focus on business impact)
+2. Design team brief (focus on user pain points and opportunities)
+3. Engineering context doc (focus on technical implications)
+
+Each should be tailored to what that audience cares about most.
+      </div>
+
+      <div class="tip-box">
+        <h4>Privacy Note</h4>
+        <p>Always anonymize user data before processing with Claude. Remove names, emails, and any personally identifiable information from transcripts.</p>
+      </div>
+
+      <h2>Example: Survey Analysis</h2>
+      <p>Here's how to analyze open-ended survey responses:</p>
+
+      <div class="code-block">
+I have 500 open-ended survey responses to the question:
+"What's the most frustrating part of using our product?"
+
+Please analyze these responses and:
+1. Categorize into 5-7 main themes
+2. Provide percentage breakdown by theme
+3. List representative quotes for each theme
+4. Identify any emerging issues mentioned by 5+ respondents
+5. Note sentiment intensity (mild frustration vs. strong negative)
+
+[Paste responses or file]
+      </div>
+
+      <h2>Advanced: Longitudinal Analysis</h2>
+      <p>Compare research findings over time to track sentiment changes:</p>
+
+      <div class="code-block">
+I'm comparing user research from two time periods:
+- Q3 2025 research (10 interviews)
+- Q1 2026 research (10 interviews)
+
+For each theme we identified, analyze:
+1. Has sentiment improved, worsened, or stayed the same?
+2. Are there new themes in Q1 2026 not present in Q3 2025?
+3. Which previous pain points have been resolved?
+4. What's driving any changes?
+
+This will help us measure the impact of our product improvements.
+      </div>
+
+      <h2>Output Templates</h2>
+      <p>Use these structured outputs for consistent research documentation:</p>
+
+      <div class="code-block">
+## Research Finding Template
+
+### Theme: [Theme Name]
+**Frequency:** [X out of Y participants mentioned this]
+**Sentiment:** [Positive/Negative/Mixed]
+
+**Key Quotes:**
+> "Quote 1" - Participant type/segment
+> "Quote 2" - Participant type/segment
+
+**Insight:** [One sentence summary of what this means]
+
+**Recommendation:** [Specific action to take]
+
+**Evidence Strength:** [Strong/Moderate/Weak]
+      </div>
+
+      <h2>Next Steps</h2>
+      <p>Get started with the <a href="../templates/feedback-analysis.html">Feedback Analysis Template</a> for ready-to-use prompts.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding: 0;">
+        <p>&copy; 2026 PM Claude Platform. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRD Template - PM Claude Platform</title>
+  <meta name="description" content="Ready-to-use Claude Code prompt for generating comprehensive Product Requirement Documents.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-content">
+      <a href="../index.html" class="logo">PM<span>Claude</span></a>
+      <ul class="nav-links">
+        <li><a href="../workflows/">Workflows</a></li>
+        <li><a href="./">Templates</a></li>
+        <li><a href="../guides/">Guides</a></li>
+        <li><a href="../guides/getting-started.html">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>PRD Template</h1>
+      <p>Generate comprehensive product requirement documents with this ready-to-use prompt.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span>/</span>
+      <a href="./">Templates</a>
+      <span>/</span>
+      PRD Template
+    </div>
+  </div>
+
+  <section class="content-section">
+    <div class="container">
+      <h2>The Template</h2>
+      <p>Copy this prompt and customize the bracketed sections for your specific feature.</p>
+
+      <div class="code-block">
+I need help writing a Product Requirements Document (PRD) for a new feature.
+
+## Context
+**Product:** [Your product name]
+**Feature:** [Feature name]
+**Author:** [Your name]
+**Date:** [Today's date]
+
+## Problem Statement
+[Describe the problem you're solving. Include data if available - metrics,
+user research findings, support tickets, etc.]
+
+## Target Users
+[Describe who will use this feature. Be specific about user segments.]
+
+## Business Goals
+[What business outcomes are you trying to achieve? Include measurable targets.]
+
+## Constraints
+- Technical: [Any technical limitations or requirements]
+- Timeline: [Any deadline constraints]
+- Resources: [Team capacity, dependencies]
+- Compliance: [Any regulatory or policy requirements]
+
+---
+
+Please generate a comprehensive PRD with the following sections:
+
+1. **Executive Summary** (2-3 sentences)
+
+2. **Problem Statement & Goals**
+   - Problem description
+   - User pain points
+   - Business objectives
+   - Success metrics (be specific and measurable)
+
+3. **User Stories**
+   - Format: "As a [user type], I want to [action] so that [benefit]"
+   - Include acceptance criteria for each story
+
+4. **Functional Requirements**
+   - Use SHALL/SHOULD/MAY format
+   - Number each requirement (FR-1, FR-2, etc.)
+   - Group by feature area
+
+5. **Non-Functional Requirements**
+   - Performance
+   - Security
+   - Accessibility
+   - Scalability
+
+6. **User Experience**
+   - Key user flows
+   - Edge cases to consider
+   - Error states
+
+7. **Success Metrics**
+   - Primary KPIs
+   - Secondary metrics
+   - How we'll measure
+
+8. **Out of Scope**
+   - What we're explicitly NOT building
+   - Future considerations
+
+9. **Dependencies & Risks**
+   - Technical dependencies
+   - Team dependencies
+   - Key risks and mitigations
+
+10. **Open Questions**
+    - Decisions still needed
+    - Areas requiring more research
+
+11. **Timeline Considerations**
+    - Suggested phases
+    - Key milestones
+
+Before generating the PRD, please ask me 3-5 clarifying questions to ensure
+the document will be comprehensive and accurate.
+      </div>
+
+      <div class="tip-box">
+        <h4>Pro Tip</h4>
+        <p>The "ask clarifying questions first" instruction is key. It helps Claude identify gaps in your thinking and produces a more thorough document.</p>
+      </div>
+
+      <h2>Customization Options</h2>
+
+      <h3>For Technical Features</h3>
+      <p>Add these sections to the request:</p>
+      <div class="code-block">
+Also include:
+- API requirements (endpoints, payloads, responses)
+- Data model changes
+- Integration requirements
+- Migration considerations
+      </div>
+
+      <h3>For User-Facing Features</h3>
+      <p>Add these sections:</p>
+      <div class="code-block">
+Also include:
+- Detailed user journey maps
+- Copy/content requirements
+- Localization considerations
+- A/B testing opportunities
+      </div>
+
+      <h3>For Platform Features</h3>
+      <p>Add these sections:</p>
+      <div class="code-block">
+Also include:
+- Multi-tenant considerations
+- Admin/configuration requirements
+- Audit logging requirements
+- Backwards compatibility
+      </div>
+
+      <h2>Follow-up Prompts</h2>
+      <p>After generating the initial PRD, use these prompts to refine it:</p>
+
+      <h3>Expand Acceptance Criteria</h3>
+      <div class="code-block">
+For user story [X], expand the acceptance criteria to include:
+- Happy path scenarios
+- Error scenarios
+- Edge cases
+- Performance requirements
+      </div>
+
+      <h3>Add Technical Detail</h3>
+      <div class="code-block">
+For requirement FR-[X], add more technical detail including:
+- Expected behavior
+- Input validation rules
+- Error handling
+- Logging requirements
+      </div>
+
+      <h3>Generate Test Cases</h3>
+      <div class="code-block">
+Based on this PRD, generate a test case outline covering:
+- Unit test scenarios
+- Integration test scenarios
+- User acceptance test cases
+- Edge case tests
+      </div>
+
+      <h2>Related Templates</h2>
+      <ul>
+        <li><a href="user-story-template.html">User Story Generator</a> - Convert PRD requirements into detailed user stories</li>
+        <li><a href="one-pager.html">Feature One-Pager</a> - Shorter format for initial alignment</li>
+        <li><a href="../workflows/prd-writing.html">PRD Writing Workflow</a> - Full workflow guide</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding: 0;">
+        <p>&copy; 2026 PM Claude Platform. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

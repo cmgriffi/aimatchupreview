@@ -1,0 +1,24 @@
+{
+  "name": "pm-claude-platform",
+  "version": "1.0.0",
+  "description": "A platform for Product Managers using Claude Code - workflows, templates, and guides",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "product-management",
+    "claude-code",
+    "ai",
+    "pm-tools",
+    "workflows",
+    "templates"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

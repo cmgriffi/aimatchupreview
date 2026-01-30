@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRD Writing Workflow - PM Claude Platform</title>
+  <meta name="description" content="Learn how to write comprehensive Product Requirement Documents using Claude Code. Step-by-step guide with examples and templates.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-content">
+      <a href="../index.html" class="logo">PM<span>Claude</span></a>
+      <ul class="nav-links">
+        <li><a href="./">Workflows</a></li>
+        <li><a href="../templates/">Templates</a></li>
+        <li><a href="../guides/">Guides</a></li>
+        <li><a href="../guides/getting-started.html">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>PRD Writing Workflow</h1>
+      <p>Create comprehensive product requirement documents in under 30 minutes using Claude Code.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span>/</span>
+      <a href="./">Workflows</a>
+      <span>/</span>
+      PRD Writing
+    </div>
+  </div>
+
+  <section class="content-section">
+    <div class="container">
+      <h2>Overview</h2>
+      <p>Writing a solid PRD is one of the most important tasks for a product manager, but it can be time-consuming. This workflow shows you how to use Claude Code to accelerate the process while maintaining quality and thoroughness.</p>
+
+      <div class="tip-box">
+        <h4>What You'll Need</h4>
+        <p>Claude Code installed and configured, a clear problem statement, and any existing research or context documents.</p>
+      </div>
+
+      <h2>The Workflow</h2>
+
+      <h3>Step 1: Start with the Problem Statement</h3>
+      <p>Begin by clearly articulating the problem you're solving. Claude works best when given clear context about the "why" before diving into solutions.</p>
+
+      <div class="code-block">
+I'm writing a PRD for a new feature. Here's the context:
+
+Problem: Users are abandoning our checkout flow at a 40% rate. User research
+shows the main pain point is having to re-enter shipping information for
+repeat purchases.
+
+Target users: Returning customers who have made at least one previous purchase.
+
+Business goal: Reduce checkout abandonment by 20% within 3 months.
+
+Help me structure a PRD for a "saved addresses" feature. Start by asking me
+any clarifying questions you need before we begin.
+      </div>
+
+      <h3>Step 2: Let Claude Ask Clarifying Questions</h3>
+      <p>One of Claude's strengths is identifying gaps in requirements. Let it ask questions before generating the document. This surfaces edge cases and considerations you might have missed.</p>
+
+      <p>Common questions Claude might ask:</p>
+      <ul>
+        <li>How many addresses should users be able to save?</li>
+        <li>Are there any compliance requirements (GDPR, PCI)?</li>
+        <li>Should this integrate with existing user profile settings?</li>
+        <li>What happens to saved addresses if a user deletes their account?</li>
+      </ul>
+
+      <h3>Step 3: Generate the Initial Draft</h3>
+      <p>After answering clarifying questions, ask Claude to generate the PRD using your team's standard format.</p>
+
+      <div class="code-block">
+Based on our discussion, please generate a complete PRD with these sections:
+
+1. Executive Summary
+2. Problem Statement & Goals
+3. User Stories
+4. Functional Requirements
+5. Non-Functional Requirements
+6. Success Metrics
+7. Out of Scope
+8. Open Questions
+9. Timeline Considerations
+
+Use specific, measurable requirements where possible.
+      </div>
+
+      <h3>Step 4: Iterate on Specific Sections</h3>
+      <p>Review the draft and ask Claude to expand or refine specific sections. This is where the real value comes in - you can quickly iterate without starting from scratch.</p>
+
+      <div class="code-block">
+The functional requirements section is good, but I need more detail on:
+1. The address validation flow
+2. Error handling scenarios
+3. Mobile-specific considerations
+
+Please expand these areas with specific acceptance criteria.
+      </div>
+
+      <h3>Step 5: Generate Edge Cases</h3>
+      <p>Ask Claude to think through edge cases you might have missed. This is one of the highest-value uses of AI in PRD writing.</p>
+
+      <div class="code-block">
+What edge cases should we consider for the saved addresses feature? Think about:
+- International addresses
+- Address format changes
+- User account scenarios
+- Integration failures
+- Security considerations
+
+For each edge case, suggest how we should handle it.
+      </div>
+
+      <h3>Step 6: Final Review Checklist</h3>
+      <p>Before finalizing, use Claude to do a final quality check.</p>
+
+      <div class="code-block">
+Review this PRD for completeness. Check for:
+1. Missing acceptance criteria
+2. Vague or unmeasurable requirements
+3. Dependencies not mentioned
+4. Potential technical risks
+5. Accessibility considerations
+
+Flag anything that needs attention.
+      </div>
+
+      <div class="tip-box">
+        <h4>Pro Tip</h4>
+        <p>Save your refined prompts as templates. Over time, you'll build a library of prompts tailored to your team's PRD style and requirements.</p>
+      </div>
+
+      <h2>Example Output</h2>
+      <p>Here's a sample of what a Claude-generated PRD section might look like:</p>
+
+      <div class="code-block">
+## Functional Requirements
+
+### FR-1: Address Management
+FR-1.1: Users SHALL be able to save up to 5 shipping addresses
+FR-1.2: Each saved address SHALL include: name, street, city, state/province,
+        postal code, country, phone number
+FR-1.3: Users SHALL be able to set a default shipping address
+FR-1.4: Users SHALL be able to edit or delete saved addresses
+
+### FR-2: Checkout Integration
+FR-2.1: Saved addresses SHALL appear as selectable options during checkout
+FR-2.2: The default address SHALL be pre-selected when checkout begins
+FR-2.3: Users SHALL be able to add a new address during checkout
+FR-2.4: New addresses added during checkout SHALL offer option to save
+
+### Acceptance Criteria for FR-1.1:
+- Given a user with 0 saved addresses, when they add an address, it is saved
+- Given a user with 5 saved addresses, when they try to add another,
+  they see an error message explaining the limit
+- Given a user with 5 addresses, they can delete one and add a new one
+      </div>
+
+      <h2>Time Savings</h2>
+      <p>With this workflow, most PMs report cutting PRD writing time by 50-70%. Here's a typical breakdown:</p>
+
+      <ul>
+        <li><strong>Traditional approach:</strong> 4-6 hours for a detailed PRD</li>
+        <li><strong>With Claude Code:</strong> 1-2 hours, including review and refinement</li>
+      </ul>
+
+      <p>The key is not just speed - it's also the quality improvement from Claude's ability to surface edge cases and ensure completeness.</p>
+
+      <h2>Next Steps</h2>
+      <p>Ready to try this workflow? Start with the <a href="../templates/prd-template.html">PRD Template</a> for a ready-to-use prompt structure.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding: 0;">
+        <p>&copy; 2026 PM Claude Platform. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

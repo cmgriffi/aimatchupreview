@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started - PM Claude Platform</title>
+  <meta name="description" content="Get started with Claude Code for product management. Installation, setup, and your first PM workflow.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-content">
+      <a href="../index.html" class="logo">PM<span>Claude</span></a>
+      <ul class="nav-links">
+        <li><a href="../workflows/">Workflows</a></li>
+        <li><a href="../templates/">Templates</a></li>
+        <li><a href="./">Guides</a></li>
+        <li><a href="getting-started.html">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Getting Started</h1>
+      <p>Your guide to using Claude Code as a product manager.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span>/</span>
+      <a href="./">Guides</a>
+      <span>/</span>
+      Getting Started
+    </div>
+  </div>
+
+  <section class="content-section">
+    <div class="container">
+      <h2>What is Claude Code?</h2>
+      <p>Claude Code is Anthropic's official command-line interface for Claude. While it's primarily designed for software development, it's an incredibly powerful tool for product managers who work closely with technical teams and need to process large amounts of information.</p>
+
+      <div class="tip-box">
+        <h4>Why Claude Code for PMs?</h4>
+        <p>Unlike web-based chat interfaces, Claude Code can read files from your computer, process multiple documents at once, and maintain context across long work sessions. This makes it perfect for PM tasks like analyzing research data, writing documentation, and working with product specs.</p>
+      </div>
+
+      <h2>Installation</h2>
+
+      <h3>Prerequisites</h3>
+      <ul>
+        <li>A computer running macOS, Linux, or Windows (with WSL)</li>
+        <li>Node.js 18 or higher installed</li>
+        <li>An Anthropic API key (get one at <a href="https://console.anthropic.com">console.anthropic.com</a>)</li>
+      </ul>
+
+      <h3>Install Claude Code</h3>
+      <p>Open your terminal and run:</p>
+      <div class="code-block">npm install -g @anthropic-ai/claude-code</div>
+
+      <h3>Authenticate</h3>
+      <p>Run Claude Code for the first time:</p>
+      <div class="code-block">claude</div>
+      <p>Follow the prompts to enter your API key or authenticate with your Anthropic account.</p>
+
+      <h2>Your First PM Session</h2>
+      <p>Let's walk through a simple example: using Claude Code to help write a feature brief.</p>
+
+      <h3>Step 1: Navigate to Your Project</h3>
+      <div class="code-block">cd ~/Documents/product-docs
+claude</div>
+
+      <h3>Step 2: Start a Conversation</h3>
+      <p>Once Claude Code is running, you can start typing. Here's a simple first prompt:</p>
+      <div class="code-block">
+I'm a product manager working on an e-commerce platform. I need to write a
+brief for a new "wishlist" feature. Can you help me think through the key
+considerations and then draft an initial brief?
+      </div>
+
+      <h3>Step 3: Iterate</h3>
+      <p>Claude will respond with questions or an initial draft. Continue the conversation to refine it:</p>
+      <div class="code-block">
+That's a good start. Can you add more detail about:
+1. Mobile experience considerations
+2. Social sharing capabilities
+3. Analytics we should track
+      </div>
+
+      <h3>Step 4: Save Your Work</h3>
+      <p>Ask Claude to save the document:</p>
+      <div class="code-block">
+Save this as a markdown file called wishlist-brief.md
+      </div>
+
+      <h2>Key Commands</h2>
+      <p>Here are the most useful commands for PMs:</p>
+
+      <ul>
+        <li><strong>/help</strong> - Show available commands</li>
+        <li><strong>/clear</strong> - Clear conversation history and start fresh</li>
+        <li><strong>/compact</strong> - Compress conversation to save context</li>
+        <li><strong>/cost</strong> - Show current session API cost</li>
+      </ul>
+
+      <h2>Working with Files</h2>
+      <p>One of Claude Code's most powerful features for PMs is the ability to work with files. You can:</p>
+
+      <h3>Reference Files in Prompts</h3>
+      <div class="code-block">
+Read the file user-research-summary.md and extract the top 5 user pain points.
+      </div>
+
+      <h3>Process Multiple Files</h3>
+      <div class="code-block">
+Look at all the markdown files in the /research folder and create a
+synthesis of common themes across all interviews.
+      </div>
+
+      <h3>Create New Documents</h3>
+      <div class="code-block">
+Based on our discussion, create a new file called Q1-roadmap-draft.md
+with the roadmap we've outlined.
+      </div>
+
+      <div class="tip-box">
+        <h4>File Access</h4>
+        <p>Claude Code can only access files in your current directory and subdirectories. Navigate to the right folder before starting your session.</p>
+      </div>
+
+      <h2>PM-Specific Tips</h2>
+
+      <h3>1. Set Context Upfront</h3>
+      <p>Start sessions by giving Claude context about your product, users, and goals:</p>
+      <div class="code-block">
+I'm the PM for [Product]. Our main users are [description].
+Currently we're focused on [goals]. Today I need help with [task].
+      </div>
+
+      <h3>2. Ask for Clarification</h3>
+      <p>Encourage Claude to ask questions before generating output:</p>
+      <div class="code-block">
+Before you write this, ask me any clarifying questions you need.
+      </div>
+
+      <h3>3. Request Specific Formats</h3>
+      <p>Tell Claude exactly how you want output structured:</p>
+      <div class="code-block">
+Format this as a table with columns for Feature, Priority, Effort, and Impact.
+      </div>
+
+      <h3>4. Iterate in Small Steps</h3>
+      <p>Build documents section by section rather than asking for everything at once.</p>
+
+      <h2>Common First Tasks for PMs</h2>
+      <p>Here are great ways to start using Claude Code:</p>
+
+      <ol>
+        <li><strong>Meeting prep</strong> - Prepare talking points and questions for stakeholder meetings</li>
+        <li><strong>Document review</strong> - Get feedback on PRDs, briefs, or specs you've written</li>
+        <li><strong>Research synthesis</strong> - Process and summarize user research or feedback</li>
+        <li><strong>Email drafting</strong> - Write stakeholder updates or announcements</li>
+        <li><strong>Competitive analysis</strong> - Structure and analyze competitor information</li>
+      </ol>
+
+      <h2>Next Steps</h2>
+      <p>Now that you're set up, explore these resources:</p>
+      <ul>
+        <li><a href="../workflows/">PM Workflows</a> - Step-by-step guides for common tasks</li>
+        <li><a href="../templates/">Templates</a> - Ready-to-use prompts</li>
+        <li><a href="best-practices.html">Best Practices</a> - Tips for power users</li>
+        <li><a href="prompt-engineering.html">Prompt Engineering</a> - Write better prompts</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding: 0;">
+        <p>&copy; 2026 PM Claude Platform. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
